@@ -7,4 +7,4 @@
 * 9/13/26 - All members, outside of class; 3 hours; Created our slides, estimated user stories, added pages to the wiki, created a burndown chart, updated the Kanban Board
 * 9/14/26 - All members, in class; 50 mins; Presented to the class, provided feedback on other presentations
 * 9/16/26 - All members, in class; 50 mins; Sprint retrospective, review and planning, read the Release 2 requirements
-* 9/18/26 - All members, in class; 50 mins; Added release 2 tasks to the Kanban Board
+* 9/18/26 - All members, in class; 50 mins; Listed tasks to complete before Monday (each team member is delegated tasks to complete); Added release 2 tasks to the Kanban Board
