@@ -14,3 +14,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/11/26  | Rewrote the abstract with the team; updated the Kanban board, began working on various Wiki pages  | IC  | 50  |
 |3| 9/12/26  | Conducted a stakeholder interview with my younger brother  | OC  | 60  |
 |3| 9/13/26  | Created part of the slideshow, created multiple wiki pages, estimated user stories with the team, updated the Kanban board, finished/finalized all other tasks for Release 1 with the team | OC  | 180 |
+|4| 9/14/26  | Presented our slideshow to the class; Continued to  | IC  | 50 |
