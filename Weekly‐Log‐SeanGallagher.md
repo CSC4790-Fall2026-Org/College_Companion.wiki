@@ -13,3 +13,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/11/26  | Revised our abstract with Arielle and Lily and started on working to write our wiki on Github | IC  | 50  |
 |3| 9/12/26  | Sat in on Lily's stakeholder interview with her brother and took notes. | OC | 60 |
 |3| 9/13/26  | Created a decent amount of the slideshow to present our pitch and created mockup screen to showcase what we want it to look like. | OC | 180 |
+|4| 9/14/26 | Presented our idea to the class and received feedback and answered any questions.| IC | 20 |
+|4| 9/16/26  | Had our sprint retrospective, planned and reviewed feedback, and went over the release 2 requirements. | IC | 50 |
+|4| 9/18/26  | Caught up with group about tasks discussed to do before next class since I was out sick during Friday's class | OC  | 50  |
+|4| 9/20/26  | Researched options for getting free AI API key or very cheap options since groq seems limited.| OC | 120 |
