@@ -3,4 +3,13 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |1| 8/24/26  | talked with potential teammates  | IC  | 20  |
 |1| 8/26/26  | discussed with team about potential ideas to do | IC| 60 |
 |1| 8/28/26  | narrowed down ideas and contacted COV director via email. Obstacles include: need response from COV director before idea fully solidified.| IC| 60 |
-|2| 8/31/26 | sprint 2 planning  | IC | 30 |
+|2| 8/31/26 | Sprint 2 planning, discussed other ideas besides the non-profit organization idea. Obstacles include: tunnel vision on one idea if it doesn't pan out with Josh.  | IC | 50 |
+|2| 9/1/26  | Discussed and sent follow-up email to Josh about any interest for non-profit app or website | OC | 20 |
+|2| 9/2/26  | Talked with Dr. Obermeyer about using sharepoint like Josh suggested in email. Obstacles include using sharepoint would have to have approval from UTS making development difficult. | IC  | 20  |
+|2| 9/4/26  | Met with Josh and discussed logistics of what he is looking for in the project and discussed obstacles | OC | 60 |
+|2| 9/4/26  | Talked with Dr. Obermeyer and discussed within our team to pivot to plan B instead of doing the non-profit app project | IC | 50 |
+|3| 9/8/26 | Brainstormed shallow trench with our group and added new entries into our kanban board of things we needed to do | OC | 120 |
+|3| 9/9/26  | Researched the tech stack to be used in our project and pros and cons of certain programs. | IC | 50 |
+|3| 9/11/26  | Revised our abstract with Arielle and Lily and started on working to write our wiki on Github | IC  | 50  |
+|3| 9/12/26  | Sat in on Lily's stakeholder interview with her brother and took notes. | OC | 60 |
+|3| 9/13/26  | Created a decent amount of the slideshow to present our pitch and created mockup screen to showcase what we want it to look like. | OC | 180 |
