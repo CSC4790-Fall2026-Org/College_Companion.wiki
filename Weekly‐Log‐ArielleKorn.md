@@ -10,3 +10,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |2| 9/2/26  | Talked with Ms. O about our potential idea, brainstormed other ideas, sent an email Josh to set up a meeting  | IC  | 50  |
 |2| 9/4/26  | Had a meeting with Josh in person to go over ideas, finalized our idea and switched to plan b | OC | 60  |
 |2| 9/4/26  | Talked with Ms. O and team about plan b, and going over deliverables and future plans  | IC  | 50  |
+|3| 9/8/26  | Brainstormed shallow trench functionality, made progress on sprint tasks and updated tasks on kanban  | OC  | 120  |
+|3| 9/9/26  | Began writing user stories, wrote email to Josh about getting in contact with Angie from CASA | IC  | 50  |
+|3| 9/11/26  | Updated abstract with new ideas, updated kanban board, worked on wiki pages  | IC  | 50  |
+|3| 9/12/26  | Had a call with Lily's brother for a stakeholder interview | OC | 60  |
+|3| 9/13/26  | worked on slideshow presentation, added all of the wiki pages for release 1, estimated user stories, updated kanban, finished release 1 tasks  | OC  | 180  |
