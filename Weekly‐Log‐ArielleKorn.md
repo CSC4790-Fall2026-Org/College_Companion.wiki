@@ -15,3 +15,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/11/26  | Updated abstract with new ideas, updated kanban board, worked on wiki pages  | IC  | 50  |
 |3| 9/12/26  | Had a call with Lily's brother for a stakeholder interview | OC | 60  |
 |3| 9/13/26  | worked on slideshow presentation, added all of the wiki pages for release 1, estimated user stories, updated kanban, finished release 1 tasks  | OC  | 180  |
+|4| 9/14/26 | presented out slideshow in class | IC  | 50 |
+|4| 9/16/26 | Did our sprint retrospective, discussed release 2 requirements, went over what to change for next sprint  | IC  | 50 |
+|4| 9/18/26 | Discussed our retrospective and made plans going forward to meet project goals, created tasks to be completed by next class on kanban  | IC  | 50 |
+|4| 9/20/26 | researched/watched figma tutorials  | OC  | 180 |
