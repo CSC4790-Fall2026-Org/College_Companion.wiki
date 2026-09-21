@@ -9,3 +9,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |2| 9/2/26  | Talked with Ms. O about our potential idea, brainstormed other ideas, sent an email Josh to set up a meeting  | IC  | 50  |
 |2| 9/4/26  | Had a meeting with Josh in person to go over ideas, finalized our idea and switched to plan b | OC | 60  |
 |2| 9/4/26  | Talked with Ms. O and team about plan b, and going over deliverables and future plans  | IC  | 50  |
+|3| 9/8/26  | Began thinking about our shallow trench, worked on sprint tasks, updated the Kanban Board  | OC  | 120  |
+|3| 9/9/26  | Researched copyright laws surrounding College Board and the Common application; finalized the shallow trench / began writing user stories with the group  | IC  | 50  |
+|3| 9/11/26  | Rewrote the abstract with the team; updated the Kanban board, began working on various Wiki pages  | IC  | 50  |
+|3| 9/12/26  | Conducted a stakeholder interview with my younger brother  | OC  | 60  |
+|3| 9/13/26  | Created part of the slideshow, created multiple wiki pages, estimated user stories with the team, updated the Kanban board, finished/finalized all other tasks for Release 1 with the team | OC  | 180 |
