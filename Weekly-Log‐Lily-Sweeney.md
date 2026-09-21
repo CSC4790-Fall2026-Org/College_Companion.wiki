@@ -14,4 +14,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/11/26  | Rewrote the abstract with the team; updated the Kanban board, began working on various Wiki pages  | IC  | 50  |
 |3| 9/12/26  | Conducted a stakeholder interview with my younger brother  | OC  | 60  |
 |3| 9/13/26  | Created part of the slideshow, created multiple wiki pages, estimated user stories with the team, updated the Kanban board, finished/finalized all other tasks for Release 1 with the team | OC  | 180 |
-|4| 9/14/26  | Presented our slideshow to the class; Continued to  | IC  | 50 |
+|4| 9/14/26  | Presented our slideshow to the class; Reviewed and commented on other presentations | IC  | 50 |
+|4| 9/16/26  | Sprint retrospective, review, and planning; read the Release 2 requirements | IC  | 50 |
+|4| 9/18/26  | Listed tasks to complete before Monday; Added release 2 tasks to the Kanban Board; Began updating wiki pages | IC  | 50 |
+|4| 9/21/26  | Sprint 5 planning; delegated tasks for our next meeting; Discussed AI design choices - still working on finalizing | IC  | 50 |
