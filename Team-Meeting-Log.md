@@ -8,3 +8,4 @@
 * 9/14/26 - All members, in class; 50 mins; Presented to the class, provided feedback on other presentations
 * 9/16/26 - All members, in class; 50 mins; Sprint retrospective, review and planning, read the Release 2 requirements
 * 9/18/26 - All members, in class; 50 mins; Listed tasks to complete before Monday (each team member is delegated tasks to complete); Added release 2 tasks to the Kanban Board
+* 9/21/26 - All members, in class; 50 mins; Sprint 5 planning; delegated tasks for our next meeting; researching  
