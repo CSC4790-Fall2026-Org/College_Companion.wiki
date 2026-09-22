@@ -18,4 +18,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |4| 9/14/26 | presented out slideshow in class | IC  | 50 |
 |4| 9/16/26 | Did our sprint retrospective, discussed release 2 requirements, went over what to change for next sprint  | IC  | 50 |
 |4| 9/18/26 | Discussed our retrospective and made plans going forward to meet project goals, created tasks to be completed by next class on kanban  | IC  | 50 |
-|4| 9/20/26 | researched/watched figma tutorials  | OC  | 180 |
+|4| 9/20/26 | researched/watched figma tutorials  | OC  | 120 |
