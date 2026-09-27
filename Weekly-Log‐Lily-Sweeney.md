@@ -17,4 +17,6 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |4| 9/14/26  | Presented our slideshow to the class; Reviewed and commented on other presentations | IC  | 50 |
 |4| 9/16/26  | Sprint retrospective, review, and planning; read the Release 2 requirements | IC  | 50 |
 |4| 9/18/26  | Listed tasks to complete before Monday; Added release 2 tasks to the Kanban Board; Began updating wiki pages | IC  | 50 |
-|4| 9/21/26  | Sprint 5 planning; delegated tasks for our next meeting; Discussed AI design choices - still working on finalizing | IC  | 50 |
+|5| 9/21/26  | Sprint 5 planning; delegated tasks for our next meeting; Discussed AI design choices - still working on finalizing | IC  | 50 |
+|5| 9/23/26  | Completed marketecture diagram; Updated wiki pages | IC  | 50 |
+|5| 9/25/26  | Discussed our AI tool decision; delegated tasks to complete over the weekend; Working on coding the shallow trench; Updated wikis and kanban board | IC  | 50 |
