@@ -18,4 +18,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |4| 9/14/26 | presented out slideshow in class | IC  | 50 |
 |4| 9/16/26 | Did our sprint retrospective, discussed release 2 requirements, went over what to change for next sprint  | IC  | 50 |
 |4| 9/18/26 | Discussed our retrospective and made plans going forward to meet project goals, created tasks to be completed by next class on kanban  | IC  | 50 |
-|4| 9/20/26 | researched/watched figma tutorials  | OC  | 120 |
+|5| 9/21/26 | we completed sprint 5 planning and further discussed what AI we would use for the chatbot  | IC  | 50 |
+|5| 9/23/26 | We completed our marketecture and updated the wiki  | IC  | 50 |
+|5| 9/24/26 | Further researched competitors to see how they are designing their site and what features they use, brainstormed other design ideas  | OC  | 90 |
+|5| 9/25/26 | We decided on our ai tool and tested different ones to see what worked, we worked on coding the shallow trench, and delegated tasks for over the weekend  | IC  | 50 |
