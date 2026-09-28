@@ -17,3 +17,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |4| 9/16/26  | Had our sprint retrospective, planned and reviewed feedback, and went over the release 2 requirements. | IC | 50 |
 |4| 9/18/26  | Caught up with group about tasks discussed to do before next class since I was out sick during Friday's class | OC  | 50  |
 |4| 9/20/26  | Researched options for getting free AI API key or very cheap options since groq seems limited.| OC | 120 |
+|5| 9/21/26 | Discussed sprint 5 tasks and gave tasks to everyone to work on for this week. | IC | 50 |
+|5| 9/23/26  | Researched more about groq how to incorporate it and other AI options. | IC | 50 |
+|5| 9/25/26  | Came to decision about specific AI tool to use with groq and add on that adds search functionality.| IC  | 50  |
+|5| 9/25/26  | Put groq API into code and got it working for prompts.| OC | 120 |
