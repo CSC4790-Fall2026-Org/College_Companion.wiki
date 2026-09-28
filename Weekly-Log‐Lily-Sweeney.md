@@ -20,3 +20,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/21/26  | Sprint 5 planning; delegated tasks for our next meeting; Discussed AI design choices - still working on finalizing | IC  | 50 |
 |5| 9/23/26  | Completed marketecture diagram; Updated wiki pages | IC  | 50 |
 |5| 9/25/26  | Discussed our AI tool decision; delegated tasks to complete over the weekend; Working on coding the shallow trench; Updated wikis and kanban board | IC  | 50 |
+|5| 9/27/26  | Working on implementing a working mock spreadsheet in Figma | OC  | 90 |
