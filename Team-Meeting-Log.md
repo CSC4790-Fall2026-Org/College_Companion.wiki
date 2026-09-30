@@ -10,4 +10,7 @@
 * 9/18/26 - All members, in class; 50 mins; Listed tasks to complete before Monday (each team member is delegated tasks to complete); Added release 2 tasks to the Kanban Board
 * 9/21/26 - All members, in class; 50 mins; Sprint 5 planning; delegated tasks for our next meeting; researching AI tools before finalizing our design choices
 * 9/23/26 - All members, in class; 50 mins; Completed marketecture diagram; Updated wiki pages
-* 9/25/26 - All members, in class; 50 mins; Discussed our AI tool decision and completed more research; delegated tasks to complete over the weekend; Working on coding the shallow trench; Updated wikis and kanban board
+* 9/25/26 - All members, in class; 50 mins; Discussed our AI tool decision and completed more research; delegated tasks to complete over the weekend; Working on coding the shallow trench; Updated wikis and Kanban board
+* 9/28/26 - All members, in class; 50 mins; 
+* 9/29/26 - All members, out of class; 180 mins; 
+* 9/30/26 - All members, in class; 50 mins; 
