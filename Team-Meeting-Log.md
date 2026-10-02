@@ -14,3 +14,4 @@
 * 9/28/26 - All members, in class; 50 mins; Updated weekly log, planned a time to meet outside of class, reworked our goals for release 2, delegated more tasks. 
 * 9/29/26 - All members, out of class; 180 mins; Arielle worked on a login feature / connecting Supabase to our project; Sean completed AI functionality; Lily began working on designing the spreadsheet in Figma and implementing it into the application. 
 * 9/30/26 - All members, in class; 50 mins; Continued working on our delegated tasks; Updated the Kanban Board; Updated wiki pages
+* 9/30/26 - All members, in class; 50 mins; Arielle pushed the Supabase connection; We troubleshooted a Supabase dependency error; Sean made changes to the homepage, Lily transferring Figma designs to code.
