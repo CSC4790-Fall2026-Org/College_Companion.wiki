@@ -25,5 +25,5 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 9/29/26  | Continued working on spreadsheet design and began coding | OC | 90 |
 |6| 9/30/26  | Continued working on the spreadsheet code; Troubleshooted a Supabase dependency issue with the team| IC | 50 |
 |6| 10/2/26  | Picked a time to meet on Sunday to finalize everything before release 2; Worked on the slideshow| IC | 50 |
-|6| 10/4/26  | Finalized the code for the spreadsheet page; Updated the Wikis; Updated the Kanban board; Fixed small issues throughout the application| OC | 50 |
+|6| 10/4/26  | Finalized the code for the spreadsheet page; Updated the Wikis; Updated the Kanban board; Fixed small issues throughout the application| OC | 120 |
 |6| 10/5/26  | In Class presentations for Release 2 | IC | 50 |
