@@ -20,9 +20,10 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/21/26  | Sprint 5 planning; delegated tasks for our next meeting; Discussed AI design choices - still working on finalizing | IC  | 50 |
 |5| 9/23/26  | Completed marketecture diagram; Updated wiki pages | IC  | 50 |
 |5| 9/25/26  | Discussed our AI tool decision; delegated tasks to complete over the weekend; Working on coding the shallow trench; Updated wikis and kanban board | IC  | 50 |
-|5| 9/27/26  | Working on implementing a working mock spreadsheet in Figma | OC  | 90 |
-|5| 9/28/26  | ___ | IC | 50 |
-|5| 9/30/26  | ___ | IC | 50 |
-|5| 10/2/26  | ___ | IC | 50 |
-|5| 10/4/26  | ___ | OC | 50 |
-|5| 10/5/26  | ___ | IC | 50 |
+|5| 9/27/26  | Working on creating/designing a working mock spreadsheet in Figma | OC  | 90 |
+|5| 9/28/26  | Updated weekly log; Reworked our goals for release 2; Delegated more tasks | IC | 50 |
+|5| 9/29/26  | Continued working on spreadsheet design and began coding | OC | 50 |
+|5| 9/30/26  | Continued working on the spreadsheet code; Troubleshooted a Supabase dependency issue with the team| IC | 50 |
+|5| 10/2/26  | Picked a time to meet on Sunday to finalize everything before release 2; Worked on the slideshow| IC | 50 |
+|5| 10/4/26  | Finalized the code for the spreadsheet page; Updated the Wikis; Updated the Kanban board; Fixed small issues throughout the application| OC | 50 |
+|5| 10/5/26  | In Class presentations for Release 2 | IC | 50 |
