@@ -21,3 +21,10 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/23/26  | Researched more about groq how to incorporate it and other AI options. | IC | 50 |
 |5| 9/25/26  | Came to decision about specific AI tool to use with groq and add on that adds search functionality.| IC  | 50  |
 |5| 9/25/26  | Put groq API into code and got it working for prompts.| OC | 120 |
+
+|6| 9/28/26 | Discussed sprint 6 tasks + gave more tasks to everyone to work on for this week. | IC | 50 |
+|6| 9/29/26  | Integrated and fixed openrouter functionality with our AI page. | OC | 90 |
+|6| 9/30/26  | Added working resources feature and fixed UI issues with homepage. | IC  | 50  |
+|6| 10/2/26  | Talked with team to figure out time to meet prior to monday to work on release 2 and added detailed instructions to install in readme.| IC | 50 |
+|6| 10/4/26  | Finalized slides with team and updated wiki .| OC | 100 |
+|6| 10/5/26  | Presented our release 2 demo. | IC | 50 |
