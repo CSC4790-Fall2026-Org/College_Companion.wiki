@@ -22,3 +22,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/23/26 | We completed our marketecture and updated the wiki  | IC  | 50 |
 |5| 9/24/26 | Further researched competitors to see how they are designing their site and what features they use, brainstormed other design ideas  | OC  | 90 |
 |5| 9/25/26 | We decided on our ai tool and tested different ones to see what worked, we worked on coding the shallow trench, and delegated tasks for over the weekend  | IC  | 50 |
+|6| 9/28/26 | Talked about goals for release 2 and delegated tasks | IC  | 50 |
+|6| 9/29/26 | Met with the team and worked individually on coding tasks, I worked more on the login feature  | OC  | 90 |
+|6| 9/30/26 | Worked on connecting the supabase to the project  | IC  | 50 |
+|6| 10/2/26 | Decided on a time to complete our release 2 tasks, and what needed to get done before Monday  | IC  | 50 |
+|6| 10/4/26 | Worked on code, finalized wiki/Kanban, made sure all release 2 tasks and presentation were complete  | OC  | 120 |
+|6| 10/5/26 | Presented our demo for release 2/progress  | IC  | 50 |
