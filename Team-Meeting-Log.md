@@ -18,3 +18,5 @@
 * 10/2/26 - All members, in class; 50 mins; Found a time to meet on Sunday to prepare for the release 2 presentation day; Worked on the slideshow for release 2
 * 10/4/26 - All members, outside of class, 120 mins; Arielle worked on finalizing the Supabase connection; Lily finalized the spreadsheet page; Sean created the instructions on how to build and execute the code; Fixed some general issues on the home page; Updated wiki pages / kanban board
 * 10/7/26 - All members, in class; 50 mins; discussed and filled out retrospective for release 2 on wiki
+* 10/9/26 - All members, outside of class; 50 mins; Completed discussing Release 2; Began our Release 3 Planning
+* 10/19/26 - All members, in class; 50 mins; __
