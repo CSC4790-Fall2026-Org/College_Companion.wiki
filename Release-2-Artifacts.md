@@ -2,7 +2,7 @@ Marketecture Diagram:
 
 <img width="497" height="280" alt="Screenshot 2026-10-19 112626" src="https://github.com/user-attachments/assets/293490ae-175b-402f-b806-0b3a17144444" />
 
-Screenshots of the 7 main pages of our website after Release 2: 
+Screenshots of the 7 main pages (Home, College Chat, and Login) of our website after Release 2: 
 
 <img width="959" height="471" alt="Screenshot 2026-10-19 162822" src="https://github.com/user-attachments/assets/2d618262-ff07-4f62-9198-c22dbed492b8" />
 
