@@ -19,4 +19,6 @@
 * 10/4/26 - All members, outside of class, 120 mins; Arielle worked on finalizing the Supabase connection; Lily finalized the spreadsheet page; Sean created the instructions on how to build and execute the code; Fixed some general issues on the home page; Updated wiki pages / kanban board
 * 10/7/26 - All members, in class; 50 mins; discussed and filled out retrospective for release 2 on wiki
 * 10/9/26 - All members, outside of class; 50 mins; Completed discussing Release 2; Began our Release 3 Planning
-* 10/19/26 - All members, in class; 50 mins; __
+* 10/19/26 - All members, in class; 50 mins; Delegated tasks for our Release 3 resubmission and future sprints
+* 10/21/26 - All members, in class; 50 mins; Added all tasks to the Kanban board; Began brainstorming alpha testers and plans for alpha testing
+* 10/23/26 - All members, in class; 50 mins; Discussed a plan for our login process - potentially switching our backend architecture; Updated wikis
