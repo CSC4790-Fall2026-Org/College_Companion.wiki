@@ -27,9 +27,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 10/2/26  | Talked with team to figure out time to meet prior to monday to work on release 2 and added detailed instructions to install in readme.| IC | 50 |
 |6| 10/4/26  | Finalized slides with team and updated wiki .| OC | 100 |
 |6| 10/5/26  | Presented our release 2 demo. | IC | 50 |
-|8| 9/28/26 | Discussed week 8 tasks + gave more tasks to everyone to work on for this week. | IC | 50 |
-|8| 9/29/26  |  | OC | 90 |
-|8| 9/30/26  |  | IC  | 50  |
-|8| 10/2/26  |  | IC | 50 |
-|8| 10/4/26  |  | OC | 100 |
-|8| 10/5/26  |  | IC | 50 |
+|8| 10/19/26 | After returning from break, discussed week 8 tasks + gave more tasks to everyone to work on for this week. | IC | 50 |
+|8| 10/19/26  | Researched other potential resources to incorporate into our resources page. | OC | 90 |
+|8| 10/21/26  | Went through and drafted all potential tests we could think of for our application to resubmit for release 2 and went through all of them. | IC | 50 |
+|8| 10/23/26  | Went through all bugs we encountered for our application and put them onto the kanban board to visualize and then discussed streamlining plans for all the different pages we have on our website and the best way to condense. | IC | 50 |
+|8| 10/4/26  | Went through and mapped out possible draft for what the final assortment of pages would be and how we could design those to be more stylistic than we currently have. | OC | 100 |
+|8| 10/26/26  | Discussed in class future plans to incorporate test scores into our program and started planning out how to incorporate it through showing what target schools match and also note if school is test optional or not. | IC | 50 |
