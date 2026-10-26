@@ -27,3 +27,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 10/2/26  | Talked with team to figure out time to meet prior to monday to work on release 2 and added detailed instructions to install in readme.| IC | 50 |
 |6| 10/4/26  | Finalized slides with team and updated wiki .| OC | 100 |
 |6| 10/5/26  | Presented our release 2 demo. | IC | 50 |
+|8| 9/28/26 | Discussed week 8 tasks + gave more tasks to everyone to work on for this week. | IC | 50 |
+|8| 9/29/26  |  | OC | 90 |
+|8| 9/30/26  |  | IC  | 50  |
+|8| 10/2/26  |  | IC | 50 |
+|8| 10/4/26  |  | OC | 100 |
+|8| 10/5/26  |  | IC | 50 |
