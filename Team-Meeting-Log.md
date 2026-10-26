@@ -22,3 +22,5 @@
 * 10/19/26 - All members, in class; 50 mins; Delegated tasks for our Release 3 resubmission and future sprints
 * 10/21/26 - All members, in class; 50 mins; Added all tasks to the Kanban board; Began brainstorming alpha testers and plans for alpha testing
 * 10/23/26 - All members, in class; 50 mins; Discussed a plan for our login process - potentially switching our backend architecture; Updated wikis
+* 10/25/26 - All members, outside of class; 120 mins; Arielle reworking the login process, Sean investing backend implementation; Lily working on adding schools to the Spreadsheet
+* 10/26/26 - All members, in class; 50 mins; Resubmitted Release 2 tasks in class; Made a plan for sprint 9; Added bugs to the Kanban Board
