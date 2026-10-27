@@ -28,3 +28,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 10/2/26 | Decided on a time to complete our release 2 tasks, and what needed to get done before Monday  | IC  | 50 |
 |6| 10/4/26 | Worked on code, finalized wiki/Kanban, made sure all release 2 tasks and presentation were complete  | OC  | 120 |
 |6| 10/5/26 | Presented our demo for release 2/progress  | IC  | 50 |
+|8| 10/19/26 | Went over tasks for resubmission for points back, started those tasks, and delegated for beginning of new sprint  | IC  | 50 |
+|8| 10/21/26 | Talked about alpha testing and added to Kanban board  | IC  | 50 |
+|8| 10/23/26 | Caught up with teammates and continued working on delegated tasks from earlier in the week  | OC  | 50 |
+|8| 10/25/26 | Worked some more on reworking our login and potential approach to parent/student login  | OC  | 120 |
+|8| 10/26/26 | Sent email for resubmitting release two missed items for points back, delegated tasks for the rest of the week  | IC  | 50 |
