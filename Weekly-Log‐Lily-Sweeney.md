@@ -27,3 +27,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 10/2/26  | Picked a time to meet on Sunday to finalize everything before release 2; Worked on the slideshow| IC | 50 |
 |6| 10/4/26  | Finalized the code for the spreadsheet page; Updated the Wikis; Updated the Kanban board; Fixed small issues throughout the application| OC | 120 |
 |6| 10/5/26  | In Class presentations for Release 2 | IC | 50 |
+|8| 10/19/26  | Delegated tasks for our Release 3 resubmission and future sprints | IC | 50 |
+|8| 10/21/26  | Added all tasks to the Kanban board; Began brainstorming alpha testers and plans for alpha testing | IC | 50 |
+|8| 10/23/26  | All members, in class; 50 mins; Discussed a plan for our login process - potentially switching our backend architecture; Updated wikis | IC | 50 |
+|8| 10/25/26  | Delegated tasks for our Release 3 resubmission and future sprints | IC | 50 |
+|8| 10/26/26  | Delegated tasks for our Release 3 resubmission and future sprints | IC | 50 |
