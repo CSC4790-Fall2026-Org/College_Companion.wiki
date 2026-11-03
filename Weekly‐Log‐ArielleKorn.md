@@ -33,3 +33,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/23/26 | Caught up with teammates and continued working on delegated tasks from earlier in the week  | OC  | 50 |
 |8| 10/25/26 | Worked some more on reworking our login and potential approach to parent/student login  | OC  | 120 |
 |8| 10/26/26 | Sent email for resubmitting release two missed items for points back, delegated tasks for the rest of the week  | IC  | 50 |
+|9| 10/28/26 | Discussed weekly goals and prepared for new tasks  | IC  | 50 |
+|9| 10/29/26 | Worked more on login feature and deciding what to use instead of just supabase  | OC  | 120 |
+|9| 10/30/26 | Finished fixing login feature and tested it out  | IC  | 50 |
+|9| 11/2/26 | Decided on our alpha testers and made our poster  | IC  | 50 |
