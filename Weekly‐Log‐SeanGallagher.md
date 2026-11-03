@@ -33,3 +33,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/23/26  | Went through all bugs we encountered for our application and put them onto the kanban board to visualize and then discussed streamlining plans for all the different pages we have on our website and the best way to condense. | IC | 50 |
 |8| 10/24/26  | Went through and mapped out possible draft for what the final assortment of pages would be and how we could design those to be more stylistic than we currently have. | OC | 100 |
 |8| 10/26/26  | Discussed in class future plans to incorporate test scores into our program and started planning out how to incorporate it through showing what target schools match and also note if school is test optional or not. | IC | 50 |
+|9| 10/28/26 | Discussed week 9 tasks + divvied up tasks for everyone to work on this week. | IC | 50 |
+|9| 10/28/26  | Researched and reached out to potential alpha testers to ask their help on testing bugs. | OC | 50 |
+|9| 10/30/26  | Discussed how we would track and share the feedback given by the alpha testers and what specific tests they should try to validate. | IC | 50 |
+|9| 11/2/26  | Designed and drew out the layout for our potential poster. | IC | 50 |
