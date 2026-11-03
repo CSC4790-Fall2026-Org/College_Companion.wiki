@@ -31,4 +31,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/21/26  | Added all tasks to the Kanban board; Began brainstorming alpha testers and plans for alpha testing | IC | 50 |
 |8| 10/23/26  | Discussed a plan for potentially switching our backend architecture; Updated the wikis | IC | 50 |
 |8| 10/25/26  | Working on manually adding schools to the Spreadsheet | OC | 120 |
-|8| 10/26/26  | Resubmitted Release 2 tasks in class; Made a plan for sprint 9; Added bugs to the Kanban Board | IC | 50 |
+|9| 10/26/26  | Resubmitted Release 2 tasks in class; Made a plan for sprint 9; Added bugs to the Kanban Board | IC | 50 |
+|9| 10/28/26  | ??| OC | 120 |
+|9| 10/30/26  | Resubmitted Release 2 tasks in class; Made a plan for sprint 9; Added bugs to the Kanban Board | IC | 50 |
+|9| 10/2/26  | Resubmitted Release 2 tasks in class; Made a plan for sprint 9; Added bugs to the Kanban Board | IC | 50 |
