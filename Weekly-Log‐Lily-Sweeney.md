@@ -34,4 +34,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |9| 10/26/26  | Resubmitted Release 2 tasks in class; Made a plan for sprint 9; Added bugs to the Kanban Board | IC | 50 |
 |9| 10/28/26  | ??| OC | 120 |
 |9| 10/30/26  | Resubmitted Release 2 tasks in class; Made a plan for sprint 9; Added bugs to the Kanban Board | IC | 50 |
-|9| 10/2/26  | Resubmitted Release 2 tasks in class; Made a plan for sprint 9; Added bugs to the Kanban Board | IC | 50 |
+|9| 10/2/26  | Listened to lecture on how to create our poster; Drafted our poster on a piece of paper | IC | 50 |
