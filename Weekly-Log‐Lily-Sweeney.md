@@ -30,8 +30,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/19/26  | Delegated tasks for our Release 3 resubmission and future sprints | IC | 50 |
 |8| 10/21/26  | Added all tasks to the Kanban board; Began brainstorming alpha testers and plans for alpha testing | IC | 50 |
 |8| 10/23/26  | Discussed a plan for potentially switching our backend architecture; Updated the wikis | IC | 50 |
-|8| 10/25/26  | Working on manually adding schools to the Spreadsheet | OC | 120 |
+|8| 10/25/26  | Working on adding schools to the Spreadsheet | OC | 120 |
 |9| 10/26/26  | Resubmitted Release 2 tasks in class; Made a plan for sprint 9; Added bugs to the Kanban Board | IC | 50 |
-|9| 10/28/26  | ??| OC | 120 |
-|9| 10/30/26  | Resubmitted Release 2 tasks in class; Made a plan for sprint 9; Added bugs to the Kanban Board | IC | 50 |
-|9| 10/2/26  | Listened to lecture on how to create our poster; Drafted our poster on a piece of paper | IC | 50 |
+|9| 10/28/26  | Worked on designing some buttons for the Checklist and associated modal layouts using Figma | IC| 50|
+|9| 10/30/26  | Began transferring my Figma designs into code | IC | 50 |
+|9| 11/1/26  | Continued working on the code for the Checklist functionality. Currently ensuring users can add schools manually. | OC | 120 |
+|10| 11/2/26  | Listened to lecture on how to create our poster; Drafted our poster on a piece of paper | IC | 50 |
