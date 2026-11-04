@@ -26,4 +26,5 @@
 * 10/26/26 - All members, in class; 50 mins; Resubmitted Release 2 tasks in class; Made a plan for sprint 9; Added bugs to the Kanban Board
 * 10/28/26 - All members, in class; 50 mins; 
 * 10/30/26 - All members, in class; 50 mins; 
-* 11/2/26 - All members, in class; 50 mins; Listened to lecture on how to create our poster; Drafted our poster on a piece of paper. 
+* 11/2/26 - All members, in class; 50 mins; Listened to lecture on how to create our poster; Drafted our poster on a piece of paper.
+* 11/4/26 - All members, in class; 50 mins; Went over test scenarios and checked them again; Updated the Kanban Board; Planned and delegated tasks for the week; Discussed remaining tasks before release 3; Sean fixed a home screen login bug. 
