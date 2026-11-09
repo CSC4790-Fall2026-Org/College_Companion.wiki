@@ -36,3 +36,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |9| 10/30/26  | Began transferring my Figma designs into code | IC | 50 |
 |9| 11/1/26  | Continued working on the code for the Checklist functionality. Currently ensuring users can add schools manually. | OC | 120 |
 |10| 11/2/26  | Listened to lecture on how to create our poster; Drafted our poster on a piece of paper | IC | 50 |
+|10| 11/4/26  | Went over test scenarios and checked them again; Updated the Kanban Board; Planned and delegated tasks for the week; Discussed remaining tasks before release 3| IC | 50 |
+|10| 11/6/26  | Absent from class - sick | IC | 50 |
+|10| 11/8/26  | Created a button to edit a school; Implemented buttons that allow users to remove requirements from a school; Added "print" button functionality | OC | 120 |
+|10| 11/9/26  | Met with buddy team to demonstrate release 3 project; Implemented the search bar functionality for the Spreadsheet | OC | 60 |
