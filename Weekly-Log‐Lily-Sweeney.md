@@ -38,5 +38,5 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |10| 11/2/26  | Listened to lecture on how to create our poster; Drafted our poster on a piece of paper | IC | 50 |
 |10| 11/4/26  | Went over test scenarios and checked them again; Updated the Kanban Board; Planned and delegated tasks for the week; Discussed remaining tasks before release 3| IC | 50 |
 |10| 11/6/26  | Absent from class - sick | IC | 50 |
-|10| 11/8/26  | Created a button to edit a school; Implemented buttons that allow users to remove requirements from a school; Added "print" button functionality | OC | 120 |
-|10| 11/9/26  | Met with buddy team to demonstrate release 3 project; Implemented the search bar functionality for the Spreadsheet | OC | 60 |
+|10| 11/8/26  | Created a button to edit a school; Implemented buttons that allow users to remove requirements from a school; Added "print" button functionality | OC | 180 |
+|10| 11/9/26  | Met with buddy team to demonstrate release 3 project; Implemented the search bar functionality for the Spreadsheet | IC | 60 |
