@@ -37,3 +37,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |9| 10/29/26 | Worked more on login feature and deciding what to use instead of just supabase  | OC  | 120 |
 |9| 10/30/26 | Finished fixing login feature and tested it out  | IC  | 50 |
 |9| 11/2/26 | Decided on our alpha testers and made our poster  | IC  | 50 |
+|10| 11/2/26  | Looked at previous posters for ideas, planned and sketched our poster | IC | 50 |
+|10| 11/4/26  | Checked our test scenarios for progress, delegated tasks, revisited kanban tasks| IC | 50 |
+|10| 11/5/26  | Looked into ways to implement a parent and student login with different visibility | OC | 60 |
+|10| 11/6/26  | Communicated with team members about tasks left to complete | IC | 50 |
+|10| 11/8/26  | Worked on some ideas for new UI and a logo | OC | 90 |
+|10| 11/9/26  | Demonstrated our application, worked on designing a logo | IC | 60 |
