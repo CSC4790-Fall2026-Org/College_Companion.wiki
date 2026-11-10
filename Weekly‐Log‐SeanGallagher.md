@@ -37,3 +37,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |9| 10/28/26  | Researched and reached out to potential alpha testers to ask their help on testing bugs. | OC | 50 |
 |9| 10/30/26  | Discussed how we would track and share the feedback given by the alpha testers and what specific tests they should try to validate. | IC | 50 |
 |9| 11/2/26  | Designed and drew out the layout for our potential poster. | IC | 50 |
+|10| 11/4/26 | Discussed week 10 tasks + split up and delegated tasks for everyone to work on this week. | IC | 50 |
+|10| 11/4/26 | Researched different UI ideas to make website stand out more as UI at the moment is a bit generic. | OC | 50 |
+|10| 11/6/26 | Was not in class because I was sick and developed mock updated UI for website.| OC | 90 |
+|10| 11/9/26 | Developed more UI elements and discussed plans for updating visualizations page. | IC | 50 |
