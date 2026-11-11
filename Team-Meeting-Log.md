@@ -29,4 +29,4 @@
 * 11/2/26 - All members, in class; 50 mins; Listened to lecture on how to create our poster; Drafted our poster on a piece of paper.
 * 11/4/26 - All members, in class; 50 mins; Went over test scenarios and checked them again; Updated the Kanban Board; Planned and delegated tasks for the week; Discussed remaining tasks before release 3; Sean fixed a home screen login bug. 
 * 11/9/26 - All members, in class; 50 mins; Finalized alpha testers, planned features we want completed by release 3; Invited our guests to the presentation; Worked on the logo  
-* 11/11/26 - All members, in class; 50 mins; 
+* 11/11/26 - All members, in class; 50 mins; Reworking the design and UI of College Companion; Updated each other on our progress on delegated tasks. 
