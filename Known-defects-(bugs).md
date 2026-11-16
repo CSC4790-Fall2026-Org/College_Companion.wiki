@@ -1,4 +1,5 @@
-## All Known Bugs (more details in kanban board)
+All Known Bugs (more details in kanban board)
+
 * Long messages go off the screen
 * College application checklist link error - fixed
 * Not able to create new login account - fixed
