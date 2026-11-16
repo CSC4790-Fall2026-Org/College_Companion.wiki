@@ -24,11 +24,11 @@
 * 10/23/26 - All members, in class; 50 mins; Discussed a plan for our login process - potentially switching our backend architecture; Updated wikis
 * 10/25/26 - All members, outside of class; 120 mins; Arielle reworking the login process, Sean investing backend implementation; Lily working on adding schools to the Spreadsheet
 * 10/26/26 - All members, in class; 50 mins; Resubmitted Release 2 tasks in class; Made a plan for sprint 9; Added bugs to the Kanban Board
-* 10/28/26 - All members, in class; 50 mins; 
-* 10/30/26 - All members, in class; 50 mins; 
+* 10/28/26 - All members, in class; 50 mins; All members searched the application in depth for known bugs and logged them so we can address them during Release 3
+* 10/30/26 - All members, in class; 50 mins; Assigned each person a certain number of bugs; Worked on fixing the addressed bugs. 
 * 11/2/26 - All members, in class; 50 mins; Listened to lecture on how to create our poster; Drafted our poster on a piece of paper.
 * 11/4/26 - All members, in class; 50 mins; Went over test scenarios and checked them again; Updated the Kanban Board; Planned and delegated tasks for the week; Discussed remaining tasks before release 3; Sean fixed a home screen login bug. 
 * 11/9/26 - All members, in class; 50 mins; Finalized alpha testers, planned features we want completed by release 3; Invited our guests to the presentation; Worked on the logo  
 * 11/11/26 - All members, in class; 50 mins; Reworking the design and UI of College Companion; Updated each other on our progress on delegated tasks. 
 * 11/13/26 - Arielle, in class; 50 min; Arielle worked on debugging the database integration 
-* 11/9/26 - All members, outside of class; 240 mins; Held alpha tests, created the slideshow, drafted our poster, made final edits to prepare for Release 3 
+* 11/15/26 - All members, outside of class; 240 mins; Held alpha tests, created the slideshow, drafted our poster, made final edits to prepare for Release 3 
