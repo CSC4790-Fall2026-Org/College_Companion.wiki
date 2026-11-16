@@ -30,3 +30,5 @@
 * 11/4/26 - All members, in class; 50 mins; Went over test scenarios and checked them again; Updated the Kanban Board; Planned and delegated tasks for the week; Discussed remaining tasks before release 3; Sean fixed a home screen login bug. 
 * 11/9/26 - All members, in class; 50 mins; Finalized alpha testers, planned features we want completed by release 3; Invited our guests to the presentation; Worked on the logo  
 * 11/11/26 - All members, in class; 50 mins; Reworking the design and UI of College Companion; Updated each other on our progress on delegated tasks. 
+* 11/13/26 - Arielle, in class; 50 min; Arielle worked on debugging the database integration 
+* 11/9/26 - All members, outside of class; 240 mins; Held alpha tests, created the slideshow, drafted our poster, made final edits to prepare for Release 3 
