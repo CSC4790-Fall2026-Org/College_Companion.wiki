@@ -39,4 +39,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |10| 11/4/26  | Went over test scenarios and checked them again; Updated the Kanban Board; Planned and delegated tasks for the week; Discussed remaining tasks before release 3| IC | 50 |
 |10| 11/6/26  | Absent from class - sick | IC | 50 |
 |10| 11/8/26  | Created a button to edit a school; Implemented buttons that allow users to remove requirements from a school; Added "print" button functionality | OC | 180 |
-|10| 11/9/26  | Met with buddy team to demonstrate release 3 project; Implemented the search bar functionality for the Spreadsheet | IC | 60 |
+|11| 11/9/26  | Met with buddy team to demonstrate release 3 project; Implemented the search bar functionality for the Spreadsheet | IC | 60 |
+|11| 11/11/26 | Discussed the design and UI of College Companion with the team; Updated each other on our progress on delegated tasks.| IC | 50 |
+|11| 11/13/26 | Absent from class - worked independently on wiki pages | IC | 50 |
+|11| 11/14/26 | Complete restructuring of the College Checklist tasks; Prevented adding duplicate schools to the spreadsheet | IC | 50 |
+|11| 11/15/26 | Finished all wiki pages, updated the Kanban board, Held alpha tests, worked on the slideshow, drafted the poster, made final edits to prepare for Release 3 | OC | 240 |
+|12| 11/16/26 | Release 3 Demo Day!! | IC | 50 |
