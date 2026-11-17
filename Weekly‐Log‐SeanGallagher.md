@@ -41,3 +41,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |10| 11/4/26 | Researched different UI ideas to make website stand out more as UI at the moment is a bit generic. | OC | 50 |
 |10| 11/6/26 | Was not in class because I was sick and developed mock updated UI for website.| OC | 90 |
 |10| 11/9/26 | Developed more UI elements and discussed plans for updating visualizations page. | IC | 50 |
+|11| 11/11/26 | Talked with other team in class and presented the state of our website and got feedback. | IC | 50 |
+|11| 11/13/26 | Was not in class, developed and reworked new UI. | OC | 50 |
+|11| 11/14/26 | Fixed bugs with new UI causing buttons to not work right on website and functionality with college chat and open router.| OC | 90 |
+|11| 11/15/26 | Met up to finalize mockup for poster before presentation on Monday and work on slides and finalize database functionality. | OC | 90 |
