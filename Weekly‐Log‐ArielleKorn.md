@@ -43,3 +43,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |10| 11/6/26  | Communicated with team members about tasks left to complete | IC | 50 |
 |10| 11/8/26  | Worked on some ideas for new UI and a logo | OC | 90 |
 |10| 11/9/26  | Demonstrated our application, worked on designing a logo | IC | 60 |
+|11| 11/9/26  | Did a demo of our progress, delegated new tasks | IC | 60 |
+|11| 11/11/26 | Talked about and reworked the design of the website| IC | 50 |
+|11| 11/13/26 | Worked on delegated tasks in class time | IC | 50 |
+|11| 11/15/26 | worked on the slideshow and final tasks, made the shift of the database from supabase to neon| OC | 240 |
+|11| 11/16/26 | presentations!| IC | 50 |
+|11| 11/16/26 | fixed some bugs with the spreadsheet, worked on colleges, vizualizations tab, and homepage| OC | 60 |
