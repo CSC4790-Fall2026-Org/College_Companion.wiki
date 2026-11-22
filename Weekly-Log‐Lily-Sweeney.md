@@ -45,3 +45,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |11| 11/14/26 | Complete restructuring of the College Checklist tasks; Prevented adding duplicate schools to the spreadsheet | IC | 50 |
 |11| 11/15/26 | Finished all wiki pages, updated the Kanban board, Held alpha tests, worked on the slideshow, drafted the poster, added functionality to the add a school button and the edit school button, made final edits to prepare for Release 3 | OC | 240 |
 |12| 11/16/26 | Release 3 Demo Day!! | IC | 50 |
+|12| 11/18/26 | Release 3 Demo Day 2! Also discussed the remaining steps and deadlines before presenting on Dec 4th | IC | 50 |
+|12| 11/20/26 | Received feedback on our poster, implemented changes to our poster, made a plan for completing final tasks| IC | 50 |
+
+
