@@ -32,3 +32,6 @@
 * 11/11/26 - All members, in class; 50 mins; Reworking the design and UI of College Companion; Updated each other on our progress on delegated tasks. 
 * 11/13/26 - Arielle, in class; 50 min; Arielle worked on debugging the database integration 
 * 11/15/26 - All members, outside of class; 240 mins; Held alpha tests, created the slideshow, drafted our poster, made final edits to prepare for Release 3 
+* 11/16/26 - All members, in class; 50 mins; Release 3 Presentation Day; took notes on other project presentations
+* 11/18/26 - All members, in class; 50 mins; Presented for Release 3 (day 2 of presentations), took notes on other projects; Discussed the final steps of the project 
+* 11/20/26 - All members, in class; 50 mins; Got feedback on our poster drafts and made changes; made a plan for completing remaining tasks
