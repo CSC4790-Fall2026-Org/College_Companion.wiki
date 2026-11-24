@@ -45,3 +45,6 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |11| 11/13/26 | Was not in class, developed and reworked new UI. | OC | 50 |
 |11| 11/14/26 | Fixed bugs with new UI causing buttons to not work right on website and functionality with college chat and open router.| OC | 90 |
 |11| 11/15/26 | Met up to finalize mockup for poster before presentation on Monday and work on slides and finalize database functionality. | OC | 90 |
+|12| 11/16/26 | Release demonstration day 1. | IC | 50 |
+|12| 11/18/26 | Release demonstration day 2. | IC | 50 |
+|12| 11/20/26 | Received feedback on poster, wrote down changes and plans to implement changes given. Additionally, organized remaining tasks and divvied up work. | IC | 50 |
