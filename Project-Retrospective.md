@@ -1,0 +1,8 @@
+A. Reflection
+Our communication and collaboration were strong throughout all of the sprints. We were able to reflect on issues or changes that needed to be made and crafted plans to make these changes. We also stayed true to our original scope. One thing we could work on is consistently pushing and pulling to the repo when making changes to code. Looking back on our 3 adjectives on MS Teams, we were able to create an application that was creative, polished, and professional. One lesson we learned was the importance of not procrastinating big features / implementations. Another thing we took away from this was how to evenly distribute work and how important time management skills are.
+
+B. Curriculum
+I think the most useful topic was Software Engineering. We utilized agile methodology, process/marketecture view diagrams, and ideas like scope / shallow trench which were all learning in the Software Engineering course. Additionally, Platform Based Computing provided us with a foundation for web and mobile application development tools which we found useful. 
+
+C. Advice 
+Start working on drafting clear shallow trench right away that outlines your scope for the project. Make sure to stick to your scope and shallow trench. Be sure to connect the frontend with the backend sooner rather than later. Wait to focus on UI elements until the end of the project, focusing on essential implementations and a basic UI first. Sometimes you might feel discouraged, but stick with it - you got this!
