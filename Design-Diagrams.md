@@ -1,4 +1,5 @@
 Marketecture View: 
+
 <img width="500" height="279" alt="image" src="https://github.com/user-attachments/assets/48718714-5655-434e-9a04-6b6b8f9f9980" />
 
 Process View: 
