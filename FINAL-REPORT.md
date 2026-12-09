@@ -1,44 +1,43 @@
-# Final Artifacts
-## Abstract
-## Final Poster
-## Lighting Talk
-## Project Management
-## Final Demo Video
+# 1. Final Artifacts
+## 1.1 Abstract
+## 1.2 Final Poster
+## 1.3 Lighting Talk
+## 1.4 Project Management
+## 1.5 Final Demo Video
 
-# Requirements 
-## Key User Stories
-## Requirements Analysis Artifact
+# 2. Requirements 
+## 2.1 Key User Stories
+## 2.2 Requirements Analysis Artifact
 
-# Scope Adjustments
-## Requirements Analysis Artifact
+# 3. Scope Adjustments
 
-# Risks
+# 4. Risks
 
-# Design
-## Design Narrative
-## Design Diagrams
+# 5. Design
+## 5.1 Design Narrative
+## 5.2 Design Diagrams
 
-# Implementation
-## Development Environment
-## Implementation Challenges
-## Code Samples
-## User Interface
+# 6. Implementation
+## 6.1 Development Environment
+## 6.2 Implementation Challenges
+## 6.3 Code Samples
+## 6.4 User Interface
 
-# Testing
-## Test Scenarios 
-## Alpha Test Results
-## Known Issues
+# 7. Testing
+## 7.1 Test Scenarios 
+## 7.2 Alpha Test Results
+## 7.3 Known Issues
 
-# AI Usage
-## Project Functionality
-## Software Engineering
+# 8. AI Usage
+## 8.1 Project Functionality
+## 8.2 Software Engineering
 
-# Future Plans for the Project
+# 9. Future Plans for the Project
 
-# Sprint Retrospective
-## Reflection
-## Curriculum
-## Advice
+# 10. Sprint Retrospective
+## 10.1 Reflection
+## 10.2 Curriculum
+## 10.3 Advice
 
 
 
