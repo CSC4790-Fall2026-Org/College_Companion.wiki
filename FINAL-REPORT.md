@@ -1,5 +1,6 @@
 # 1. Final Artifacts
 ## 1.1 Abstract
+[Sean Galagher, Arielle Korn, and Lily Sweeney’s College Companion abstract](https://github.com/CSC4790-Fall2026-Org/College_Companion/wiki/Project-Abstract)
 ## 1.2 Final Poster
 ## 1.3 Lighting Talk
 ## 1.4 Project Management
