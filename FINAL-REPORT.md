@@ -22,7 +22,7 @@
 | As a student, I want to access a spreadsheet that keeps track of progress surrounding the application process. | Met *shallow trench |
 | As a student, I want to be able to add an item to the spreadsheet so that I can keep track of other required tasks. | Met *shallow trench |
 | As a student, I want to be able to remove an item from the spreadsheet so that I only am keeping track of required tasks from my schools. | Met *shallow trench |
-| As a student, I want to be able to select schools to apply to so that those requirements and deadlines are visible to me on my spreadsheet |
+| As a student, I want to be able to select schools to apply to so that those requirements and deadlines are visible to me on my spreadsheet | Met *shallow trench
 | As a student, I want to be able to remove a School from the spreadsheet so that I only am keeping track of required tasks from the schools I am interested in | Met *shallow trench |
 | As a student, I want to view progress updates throughout the application so that I can monitor my progress. | Met *shallow trench |
 | As a student, I want to view a to do list with the next deadlines/due dates so that I can monitor the most pressing tasks without having to view the spreadsheet | Met *shallow trench |
