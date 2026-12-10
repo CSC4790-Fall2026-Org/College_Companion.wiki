@@ -1,6 +1,6 @@
 # 1. Final Artifacts
 ## 1.1 Abstract
-[Sean Galagher, Arielle Korn, and Lily Sweeney’s College Companion abstract](https://github.com/CSC4790-Fall2026-Org/College_Companion/wiki/Project-Abstract)
+[Sean Gallagher, Arielle Korn, and Lily Sweeney’s College Companion abstract](https://github.com/CSC4790-Fall2026-Org/College_Companion/wiki/Project-Abstract)
 
 ## 1.2 Final Poster
 [Final Poster Link](https://github.com/CSC4790-Fall2026-Org/final-presentation-2026/blob/main/poster/College_Companion_Poster.jpg)
