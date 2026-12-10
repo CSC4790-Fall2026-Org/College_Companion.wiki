@@ -12,6 +12,8 @@
 [Github Kanban Board Link](https://github.com/orgs/CSC4790-Fall2026-Org/projects/18)
 
 ## 1.5 Final Demo Video
+[College Companion Demo Video](https://drive.google.com/file/d/1muvJYTXr0LWmndOzLcXeRzkUD4o5jNHK/view?usp=sharing)
+
 
 # 2. Requirements 
 ## 2.1 Key User Stories
